@@ -1,4 +1,7 @@
 # Ejemplos de Patrones de Diseño en Java
+
+[![CI](https://github.com/HFernandoCR/design-patterns-java/actions/workflows/ci.yml/badge.svg)](https://github.com/HFernandoCR/design-patterns-java/actions/workflows/ci.yml)
+
 Este repositorio sirve como material de apoyo para la asignatura "Diseño e Implementación de Software con Patrones".
 
 ## Contenido
